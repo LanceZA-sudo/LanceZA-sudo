@@ -9,7 +9,7 @@
 
 ## 🧠 About Me
 
-I'm a cybersecurity student completing my **BSc in Network & Security** and currently pursuing my **Honours degree** in the same field. My goal is to become a professional **Penetration Tester** — finding vulnerabilities before the bad guys do.
+I'm a cybersecurity student completing my **BSc in Network & Security** and currently pursuing my **Honours degree** in the same field. My goal is to become a professional **Penetration Tester**, finding vulnerabilities before they they get exploited.
 
 I'm currently working through an intensive 7-month penetration testing curriculum covering everything from **network fundamentals** to **Active Directory exploitation**, **web application attacks**, and **cloud security**.
 
@@ -52,16 +52,27 @@ I don't just study theory — I build, break, and document everything.
 
 ## 📚 Currently Training
 ✅ Module 1 — Network Architecture & OSI Stack
+
 ✅ Module 2 — Linux System Administration & Hardening
+
 ✅ Module 3 — Windows Internals & Enterprise Foundations
+
 🔄 Module 4 — Python for Penetration Testers
+
 ⏳ Module 5 — The Kali Arsenal & Tool Mastery
+
 ⏳ Module 6 — Web Application Penetration Testing
+
 ⏳ Module 7 — Infrastructure Pentesting & Methodology
+
 ⏳ Module 8 — Active Directory Dominance
+
 ⏳ Module 9 — Cloud Security (AWS)
+
 ⏳ Module 10 — Professional Reporting & Communication
+
 ⏳ Module 11 — Interview & Job Search Engine
+
 ⏳ Module 12 — Final Capstone & Audit
 
 
@@ -92,7 +103,7 @@ I don't just study theory — I build, break, and document everything.
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=LanceZA-sudo&show_icons=true&theme=chartreuse-dark&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOURUSERNAME&theme=chartreuse-dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LanceZA-sudo&theme=chartreuse-dark&hide_border=true" width="48%" />
 </p>
 
 ---
